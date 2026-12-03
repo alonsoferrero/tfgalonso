@@ -19,3 +19,10 @@ Completar la fecha de consulta y el código de serie al descargar cada una.
 | Comunicados de precios de Flint Group (2022, 2023) | Fechas y magnitud de las subidas | Fechar los eventos de subida | (pendiente) | |
 
 Nota: el INE está pasando a CNAE-2025. Comprobar que las series 2021-2026 son comparables.
+
+## Cómo localizar las series de artes gráficas y tintas (INE)
+
+- Clasificación CNAE-2009: artes gráficas = división 18 (181 impresión y servicios relacionados, 182 reproducción de soportes grabados). Tintas de imprenta = grupo 20.3 (pinturas, barnices y revestimientos similares; tintas de imprenta y masillas).
+- Tablas encontradas (base 2021, sin verificar su contenido): IPI secciones (tpx 73709) y grupos (t 60275); ICN divisiones (tpx 78911); IPRIX/IPRIM divisiones (tpx 78916) y grupos (tpx 78914); IPRI ponderaciones por clases (t 61535).
+- La tabla 1800 del IPRI por divisiones solo llega a 2012: no sirve.
+- Los códigos de serie definitivos los genera `R/01_descarga_publicos.R` (columna `cod_serie` del CSV resultante). Copiarlos aquí al ejecutarlo.
