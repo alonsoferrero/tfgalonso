@@ -1,0 +1,32 @@
+# ---- DATOS CONFIDENCIALES DE la empresa colaboradora: NUNCA AL REPOSITORIO ----
+# (Acuerdo de confidencialidad, cláusulas 3 y 4)
+data/asg_raw/*
+data/asg_interim/*
+data/sample/*
+!data/asg_raw/.gitkeep
+!data/asg_interim/.gitkeep
+!data/sample/.gitkeep
+
+# Tablas de equivalencia ID <-> CIF/nombre y factor de reescalado
+mapa*
+*equivalencias*
+*factor*
+.Renviron
+.secrets*
+
+# Ficheros de datos en cualquier sitio
+*.xlsx
+*.xls
+*.csv
+*.rds
+*.RData
+*.parquet
+
+# Excepción: datos públicos oficiales (solo si decides subirlos)
+!data/public/*.csv
+!data/public/*.xlsx
+
+# Sistema
+.Rproj.user/
+.Rhistory
+.DS_Store
