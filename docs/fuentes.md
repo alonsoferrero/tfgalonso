@@ -20,9 +20,18 @@ Completar la fecha de consulta y el código de serie al descargar cada una.
 
 Nota: el INE está pasando a CNAE-2025. Comprobar que las series 2021-2026 son comparables.
 
-## Cómo localizar las series de artes gráficas y tintas (INE)
+## Series del INE localizadas (3/12/2026, API Tempus3, base 2021, mensuales)
 
-- Clasificación CNAE-2009: artes gráficas = división 18 (181 impresión y servicios relacionados, 182 reproducción de soportes grabados). Tintas de imprenta = grupo 20.3 (pinturas, barnices y revestimientos similares; tintas de imprenta y masillas).
-- Tablas encontradas (base 2021, sin verificar su contenido): IPI secciones (tpx 73709) y grupos (t 60275); ICN divisiones (tpx 78911); IPRIX/IPRIM divisiones (tpx 78916) y grupos (tpx 78914); IPRI ponderaciones por clases (t 61535).
-- La tabla 1800 del IPRI por divisiones solo llega a 2012: no sirve.
-- Los códigos de serie definitivos los genera `R/01_descarga_publicos.R` (columna `cod_serie` del CSV resultante). Copiarlos aquí al ejecutarlo.
+| Fuente | Código | Serie | Tabla | Cobertura vista |
+|---|---|---|---|---|
+| IPRI | IPR37399 | Artes gráficas y servicios relacionados (índice, mercado interior) | 61524 | 2021/01 a 2026/10 |
+| IPRI | IPR37398 | Reproducción de soportes grabados (índice) | 61524 | idem |
+| IPRI | IPR37394 | Pinturas, barnices, tintas de imprenta y masillas (índice) | 61524 | idem |
+| IPI | IPI14070 | Artes gráficas y servicios relacionados (índice) | 60275 | 2021/01 a 2026/09 |
+| IPI | IPI14069 | Reproducción de soportes grabados (índice) | 60275 | |
+| IPI | IPI14064 | Pinturas, barnices, tintas de imprenta y masillas (índice) | 60275 | |
+| ICN | ICN2294 | Artes gráficas y reproducción de soportes grabados (índice) | 61703 | |
+
+Clasificación CNAE-2009: artes gráficas = división 18; tintas de imprenta = grupo 20.3.
+Las tablas antiguas del IPRI (ids 1800 y 3393) terminan en 2012-2013 y no sirven.
+Pendiente: comprobar la cobertura de las series IPI14069, IPI14064 e ICN2294 al ejecutar el script.
