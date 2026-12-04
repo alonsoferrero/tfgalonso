@@ -18,13 +18,16 @@ mapa*
 *.xlsx
 *.xls
 *.csv
+*.zip
+*.gz
 *.rds
 *.RData
 *.parquet
 
-# Excepción: datos públicos oficiales (solo si decides subirlos)
-!data/public/*.csv
-!data/public/*.xlsx
+# Excepción: datos públicos oficiales (INE, Eurostat, OMIE), tal cual se descargaron
+!data/public/**/*.csv
+!data/public/**/*.tsv.gz
+!data/public/**/*.zip
 
 # Sistema
 .Rproj.user/

@@ -10,7 +10,7 @@ Trabajo Fin de Grado, Business Analytics (UFV), curso 26/27. Autor: Alonso Ferre
 |---|---|---|
 | `R/` | Código | Sí |
 | `docs/` | Notas y fuentes | Sí |
-| `data/public/` | Datos oficiales (INE, OMIE, etc.) | Sí, o solo el script que los descarga |
+| `data/public/` | Datos oficiales (INE, Eurostat, OMIE), ver [`data/public/README.md`](data/public/README.md) | Sí |
 | `data/asg_raw/` | Exportaciones originales de la empresa colaboradora | **NO** (ignorada por git) |
 | `data/asg_interim/` | Datos de la empresa colaboradora ya unidos o limpios | **NO** |
 | `data/sample/` | Muestra anonimizada | **NO** hasta tener la conformidad escrita de la empresa colaboradora |
@@ -23,6 +23,10 @@ Los datos de la empresa colaboradora son información confidencial. Las carpetas
 2. `R/01_descarga_publicos.R`: descarga de datos públicos (completar códigos de serie).
 3. `R/02_anonimizar_asg.R`: anonimiza y reescala (solo en local).
 
-## Fuentes públicas previstas
+## Datos públicos
 
-Ver `docs/fuentes.md`.
+Indice con enlaces y descripción de cada fichero en [`data/public/README.md`](data/public/README.md). Fuentes previstas y series: [`docs/fuentes.md`](docs/fuentes.md).
+
+## Datos de la empresa colaboradora
+
+No se publican. La muestra anonimizada se entrega a la universidad por Canvas.
